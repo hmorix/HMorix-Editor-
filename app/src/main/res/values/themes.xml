@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.HmorixEditor" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0B0E14</item>
+        <item name="android:navigationBarColor">#131822</item>
+    </style>
+</resources>
